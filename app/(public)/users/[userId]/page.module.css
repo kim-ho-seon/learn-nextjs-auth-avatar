@@ -1,0 +1,83 @@
+.container {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.header,
+.avatarContainer {
+  background-color: #F7F7F7;
+}
+
+.header {
+  border-radius: 14px;
+  text-align: center;
+  padding: 13px;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 22px;
+  position: relative;
+  margin-top: 14px;
+}
+
+.avatarContainer {
+  padding: 33px 88px 0;
+}
+
+.avatar {
+  width: 304px;
+  height: 304px;
+  margin: 0 aut0;
+}
+
+.header::before,
+.header::after {
+  content: " ";
+  width: 11px;
+  height: 20px;
+  background-color: #ECECEC;
+  position: absolute;
+  top: -14px;
+  z-index: -1;
+}
+
+.header::before {
+  left: 30%;
+}
+
+.header::after {
+  right: 30%;
+}
+
+.avatarContainer {
+  border-radius: 32px;
+  margin-bottom: 24px;
+}
+
+.profile {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  padding: 32px;
+  gap: 11px 40px;
+}
+
+.profile>* {
+  display: flex;
+  align-items: center;
+}
+
+.label {
+  color: #838383;
+  font-weight: 500;
+}
+
+.name {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.email {
+  font-weight: 500;
+}

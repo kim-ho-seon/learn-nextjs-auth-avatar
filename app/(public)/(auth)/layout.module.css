@@ -1,0 +1,11 @@
+.container {
+  background-color: #F7F7F7;
+  padding: 36px;
+}
+
+.card {
+  width: 100%;
+  max-width: 576px;
+  padding: 56px 48px;
+  margin: 0 auto;
+}

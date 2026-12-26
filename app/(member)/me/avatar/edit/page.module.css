@@ -1,0 +1,9 @@
+.container {
+  min-height: 100vh;
+  background-image: url('../../../../../assets/grid-bg.svg');
+  background-color: #f7f7f7;
+  background-repeat: repeat;
+  background-position: -24px -24px;
+  padding: 24px;
+  position: relative;
+}

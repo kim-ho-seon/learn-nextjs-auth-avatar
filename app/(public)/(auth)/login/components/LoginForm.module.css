@@ -1,0 +1,26 @@
+.label,
+.input,
+.button {
+  display: block;
+  width: 100%;
+}
+
+.label {
+  margin: 0;
+}
+
+.input {
+  margin: 8px 0 24px;
+}
+
+.error {
+  color: #ff0000;
+  font-size: 14px;
+  margin: 8px 0 24px;
+}
+
+.button {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 40px 0 32px;
+}

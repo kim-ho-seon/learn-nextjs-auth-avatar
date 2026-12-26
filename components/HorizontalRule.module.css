@@ -1,0 +1,20 @@
+.horizontalRule {
+  border: none;
+  width: auto;
+  height: 1px;
+  background-color: #E1E1E1;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.container > .horizontalRule {
+  flex-grow: 1;
+}
+
+.text {
+  color: #636363;
+}

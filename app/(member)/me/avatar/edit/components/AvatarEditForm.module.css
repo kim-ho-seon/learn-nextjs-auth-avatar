@@ -1,0 +1,57 @@
+.avatarEditFormMenu {
+  max-width: 1080px;
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 24px;
+  margin: 0 auto;
+}
+
+.preview {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.avatarContainer {
+  position: relative;
+}
+
+.avatarProperties {
+  position: absolute;
+  top: 0;
+  right: calc(100% + 111px);
+}
+
+.avatarPropertiesTitle {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.properties {
+  display: grid;
+  width: max-content;
+  grid-template-columns: max-content minmax(128px, 1fr);
+  gap: 16px;
+}
+
+.propertyName {
+  display: flex;
+  align-items: center;
+}
+
+.propertyValue {
+  border-radius: 32px;
+  padding: 4px 16px;
+  background-color: #e6e6e6;
+}
+
+.footer {
+  border-radius: 16px;
+  border: 9px solid #ffffff;
+  background: #fff;
+  margin-top: 24px;
+  padding: 20px 8px 23px;
+}

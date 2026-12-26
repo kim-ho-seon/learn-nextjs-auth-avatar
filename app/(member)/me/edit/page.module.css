@@ -1,0 +1,55 @@
+.container {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 0 36px 36px;
+}
+
+.header {
+  padding: 0 32px;
+  text-align: center;
+  position: relative;
+  margin-bottom: 48px;
+}
+
+.backLink {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+}
+
+.heading {
+  color: #000;
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.label,
+.input,
+.textArea,
+.button {
+  display: block;
+  width: 100%;
+}
+
+.label {
+  margin: 0;
+}
+
+.input {
+  margin: 8px 0 24px;
+}
+
+.textArea {
+  resize: none;
+}
+
+.button {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 40px 0 32px;
+}

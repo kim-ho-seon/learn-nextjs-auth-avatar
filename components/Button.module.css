@@ -1,0 +1,32 @@
+.button {
+  display: inline-block;
+  padding: 13px 24px;
+  border: none;
+  border-radius: 9999px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+a.button {
+  text-decoration: none;
+}
+
+.button.primary {
+  color: #FFFFFF;
+  background-color: var(--primary-color);
+}
+
+.button.secondary {
+  color: #000000;
+  background-color: #F2F2F2;
+}
+
+.button.minimal {
+  color: #000000;
+  background-color: #FFFFFF;
+}
+
+.button.outline {
+  background-color: #FFFFFF;
+  border: 1px solid #E1E1E1;
+}
