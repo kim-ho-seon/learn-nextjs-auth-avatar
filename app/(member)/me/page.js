@@ -14,19 +14,8 @@ export const metadata = {
 };
 
 async function MyPage() {
-  // const user = await fetchMe();
-  // const avatar = await fetchMyAvatar();
-  const user = {
-    name: "김코드잇",
-    email: "test@test.com",
-  };
-  const avatar = {
-    skin: "tone200",
-    hairType: "short1",
-    hairColor: "black",
-    clothes: "tshirtBasic",
-    accessories: "none",
-  };
+  const user = await fetchMe();
+  const avatar = await fetchMyAvatar();
 
   return (
     <div className={styles.container}>
