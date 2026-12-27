@@ -4,8 +4,6 @@ import {RandomAvatarProvider} from "./components/RandomAvatarProvider";
 import RandomAvatarSelector from "./components/RandomAvatarSelector";
 import RandomAvatar from "./components/RandomAvatar";
 import styles from "./page.module.css";
-import {fetchMe} from "../data";
-import {redirect} from "next/navigation";
 
 export const metadata = {
   title: "avatr",
@@ -13,10 +11,6 @@ export const metadata = {
 };
 
 async function HomePage() {
-  const user = await fetchMe();
-  if (user) {
-    redirect("/me");
-  }
   return (
     <RandomAvatarProvider>
       <div className={styles.container}>
